@@ -309,6 +309,22 @@ window.PORTFOLIO_CONTENT = {
   "notes": [],
   "gallery": [],
   "custom": [],
-  "sections": [],
+  "sections": [
+    {
+      "id": "block-81662ae6-a1b0-4981-b751-a846f2f106d2",
+      "title": "New section",
+      "eyebrow": "",
+      "description": "",
+      "layout": "stack",
+      "tone": "plain",
+      "nav": false,
+      "navLabel": "",
+      "hidden": false,
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": []
+    }
+  ],
   "design": {}
 };
