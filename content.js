@@ -15,7 +15,8 @@ window.PORTFOLIO_CONTENT = {
     "accent": "#52796c",
     "background": "#f8f7f3",
     "ink": "#18334a",
-    "facebook": "https://www.facebook.com/Injamam.H.Masum"
+    "facebook": "https://www.facebook.com/Injamam.H.Masum",
+    "orcid": ""
   },
   "education": [
     {
