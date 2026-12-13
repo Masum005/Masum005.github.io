@@ -14,13 +14,32 @@ window.PORTFOLIO_CONTENT = {
     "location": "China · Bangladesh",
     "accent": "#52796c",
     "background": "#f8f7f3",
-    "ink": "#18334a"
+    "ink": "#18334a",
+    "facebook": "https://www.facebook.com/Injamam.H.Masum"
   },
   "education": [
     {
-      "title": "Doctoral studies",
+      "title": "PhD — Space Technology Application",
       "meta": "Beihang University · China",
-      "description": "Space technology and GNSS remote sensing.",
+      "description": "August 2024 – Present",
+      "link": "https://www.buaa.edu.cn/",
+      "kind": "",
+      "images": [],
+      "hidden": false
+    },
+    {
+      "title": "Master’s — Information and Communication Engineering",
+      "meta": "Beihang University · China",
+      "description": "Class of 2023",
+      "link": "https://www.buaa.edu.cn/",
+      "kind": "",
+      "images": [],
+      "hidden": false
+    },
+    {
+      "title": "Bachelor’s — Electronics and Information Engineering",
+      "meta": "Beihang University · China",
+      "description": "September 2015 – June 2019",
       "link": "https://www.buaa.edu.cn/",
       "kind": "",
       "images": [],
