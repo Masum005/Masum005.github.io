@@ -1,1 +1,23 @@
-{"version":1,"posts":[]}
+{
+  "version": 1,
+  "posts": [
+    {
+      "title": "GNSS-R: Turning Reflected Satellite Signals into Earth Observations",
+      "body": "Have you ever wondered whether the same satellite signals that help us navigate can also reveal information about the Earth's surface?\n\nGlobal Navigation Satellite System Reflectometry (GNSS-R) is an innovative remote sensing technique that uses navigation signals reflected from the Earth's surface to observe environmental conditions. Instead of transmitting its own signals, GNSS-R takes advantage of existing signals from satellite navigation systems such as GPS, Galileo, and BeiDou.\n\nWhen these signals interact with the ocean, land, or ice, their reflected characteristics change depending on surface properties. By analysing these changes, researchers can estimate ocean surface winds, monitor soil moisture, investigate sea ice, and study other environmental processes.\n\nOne particularly fascinating application is tropical cyclone monitoring. NASA's Cyclone Global Navigation Satellite System (CYGNSS) demonstrates how reflected navigation signals can provide valuable observations of ocean surface winds under challenging weather conditions.\n\nAs a PhD researcher, my interest in GNSS-R extends beyond satellite signal processing. I am particularly interested in understanding how ocean surface conditions, wind–wave interactions, and extreme weather influence satellite-derived wind observations.\n\nWhat makes this technology exciting to me is its ability to transform signals originally designed for navigation into valuable scientific measurements. It represents a creative intersection of space technology, engineering, remote sensing, and environmental science.\n\nThere is still much to explore, and I look forward to sharing more insights from my research journey through this blog.\n# Heading\n**Text**\n[photo:1]",
+      "location": "Hangzhou, China",
+      "images": [
+        "assets/blog/8aec2c4d7a77c599d70915df3a0165d0232d70be040aacb1e606581df46d4bff.jpg"
+      ],
+      "category": "Research & Technology",
+      "tags": [
+        "GNSS-R",
+        "Remote Sensing"
+      ],
+      "coverIndex": -1,
+      "format": "formatted-v1",
+      "id": "c262a625-f789-4e76-9f2e-a1d48ec99d15",
+      "createdAt": "2026-12-13T08:34:42.887Z",
+      "updatedAt": "2026-12-13T08:34:42.887Z"
+    }
+  ]
+}
