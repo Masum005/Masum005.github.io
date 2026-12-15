@@ -613,7 +613,8 @@ window.PORTFOLIO_CONTENT = {
       ],
       "worker": "",
       "sitekey": "",
-      "backgroundV62": true
+      "backgroundV62": true,
+      "brandName": "Injamam H Maasum"
     }
   }
 };
