@@ -555,23 +555,7 @@ window.PORTFOLIO_CONTENT = {
       "children": []
     }
   ],
-  "sections": [
-    {
-      "id": "block-81662ae6-a1b0-4981-b751-a846f2f106d2",
-      "title": "New section",
-      "eyebrow": "",
-      "description": "",
-      "layout": "stack",
-      "tone": "plain",
-      "nav": false,
-      "navLabel": "",
-      "hidden": false,
-      "images": [],
-      "documents": [],
-      "related": [],
-      "children": []
-    }
-  ],
+  "sections": [],
   "design": {
     "v6": {
       "version": 1,
