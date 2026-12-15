@@ -166,47 +166,71 @@ window.PORTFOLIO_CONTENT = {
       "documents": [],
       "related": [],
       "children": []
+    },
+    {
+      "id": "pub-vehicle-reid",
+      "title": "Vehicle Re-Identification for Intelligent Transport System Using DOLGNet Attention Model",
+      "meta": "2023 · 8th International Conference on Image, Vision and Computing (ICIVC)",
+      "kind": "Conference paper",
+      "description": "Attention-based vehicle re-identification for intelligent transportation systems.",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wIFHvbAAAAAJ&citation_for_view=wIFHvbAAAAAJ:W7OEmFMy1HYC",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": []
     }
   ],
   "projects": [
     {
-      "title": "Machine learning: regression",
-      "meta": "Python · Jupyter Notebook",
-      "description": "Public code exploring linear regression.",
-      "link": "https://github.com/Masum005/linear-regression-using-python-and-Machine-learning",
-      "kind": "",
+      "id": "tc-wind",
+      "title": "Satellite-Based Wind Assessment in Tropical Cyclones",
+      "meta": "2026 · GNSS-R · CYGNSS",
+      "kind": "Remote sensing",
+      "description": "Distinguishing local wind retrieval differences from local-to-storm-scale intensity mismatch in tropical cyclones.",
+      "link": "https://doi.org/10.1109/JSTARS.2026.3752839",
+      "v6": {
+        "method": "Collocated CYGNSS and ASCAT winds, with IBTrACS storm-scale intensity as a separate comparison.",
+        "findings": "The study distinguishes differences between local satellite observations from the representativeness mismatch introduced by comparing local winds with storm-scale intensity."
+      },
       "images": [],
-      "hidden": false,
-      "id": "item-projects-0",
       "documents": [],
       "related": [],
-      "children": []
+      "children": [],
+      "hidden": false
     },
     {
-      "title": "Feature engineering",
-      "meta": "Python · Data science",
-      "description": "Public notebooks for feature transformation and encoding.",
-      "link": "https://github.com/Masum005/Feature-Trasformation-using-python-and-Machine-learning",
-      "kind": "",
+      "id": "gps-waveforms",
+      "title": "GPS-Based Ocean Wind Speed Estimation",
+      "meta": "2026 · Signal processing",
+      "kind": "GNSS-R",
+      "description": "Exploring the relationship between reflected GPS power waveforms and sea surface wind speed.",
+      "link": "https://www.multiresearchjournal.com/arclist/list-2026.6.4/id-6797",
+      "v6": {
+        "method": "Ocean wave spectrum modelling, surface slope variance, Z–V scattering simulation and linear regression.",
+        "findings": "The study reports a relationship between waveform amplitudes and wind speed."
+      },
       "images": [],
-      "hidden": false,
-      "id": "item-projects-1",
       "documents": [],
       "related": [],
-      "children": []
+      "children": [],
+      "hidden": false
     },
     {
-      "title": "Decision tree classification",
-      "meta": "Machine learning · Python",
-      "description": "Public classification notebook.",
-      "link": "https://github.com/Masum005/Decision-Tree-Classifier-using-python-and-Machine-learning",
-      "kind": "",
+      "id": "vehicle-reid",
+      "title": "AI-Based Vehicle Re-Identification",
+      "meta": "2023 · IEEE ICIVC",
+      "kind": "Computer vision",
+      "description": "Attention-based deep learning for identifying vehicles across camera views in intelligent transportation systems.",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wIFHvbAAAAAJ&citation_for_view=wIFHvbAAAAAJ:W7OEmFMy1HYC",
+      "v6": {
+        "method": "Vehicle feature extraction with a DOLGNet attention model.",
+        "findings": ""
+      },
       "images": [],
-      "hidden": false,
-      "id": "item-projects-2",
       "documents": [],
       "related": [],
-      "children": []
+      "children": [],
+      "hidden": false
     }
   ],
   "skills": [
@@ -308,7 +332,47 @@ window.PORTFOLIO_CONTENT = {
   "interests": [],
   "notes": [],
   "gallery": [],
-  "custom": [],
+  "custom": [
+    {
+      "title": "Machine learning: regression",
+      "meta": "Python · Jupyter Notebook",
+      "description": "Public code exploring linear regression.",
+      "link": "https://github.com/Masum005/linear-regression-using-python-and-Machine-learning",
+      "kind": "",
+      "images": [],
+      "hidden": false,
+      "id": "item-projects-0",
+      "documents": [],
+      "related": [],
+      "children": []
+    },
+    {
+      "title": "Feature engineering",
+      "meta": "Python · Data science",
+      "description": "Public notebooks for feature transformation and encoding.",
+      "link": "https://github.com/Masum005/Feature-Trasformation-using-python-and-Machine-learning",
+      "kind": "",
+      "images": [],
+      "hidden": false,
+      "id": "item-projects-1",
+      "documents": [],
+      "related": [],
+      "children": []
+    },
+    {
+      "title": "Decision tree classification",
+      "meta": "Machine learning · Python",
+      "description": "Public classification notebook.",
+      "link": "https://github.com/Masum005/Decision-Tree-Classifier-using-python-and-Machine-learning",
+      "kind": "",
+      "images": [],
+      "hidden": false,
+      "id": "item-projects-2",
+      "documents": [],
+      "related": [],
+      "children": []
+    }
+  ],
   "sections": [
     {
       "id": "block-81662ae6-a1b0-4981-b751-a846f2f106d2",
@@ -326,5 +390,47 @@ window.PORTFOLIO_CONTENT = {
       "children": []
     }
   ],
-  "design": {}
+  "design": {
+    "v6": {
+      "version": 1,
+      "heading": "Hi, I’m Masum.",
+      "eyebrow": "GNSS-R · OCEAN REMOTE SENSING · TROPICAL CYCLONES",
+      "lead": "I explore the ocean from space, using reflected satellite signals to understand ocean surface winds and tropical cyclones.",
+      "bio": "PhD Researcher in Space Technology Application at Beihang University and Director (GIS) at MCERC, Bangladesh.",
+      "background": "assets/v6/ocean.webp",
+      "portrait": "assets/v6/portrait.webp",
+      "position": 100,
+      "portraitSize": 94,
+      "darkness": 78,
+      "height": 76,
+      "theme": "dark",
+      "accent": "#64d8ef",
+      "nav": [
+        "Home",
+        "Research",
+        "Background",
+        "Work",
+        "Projects",
+        "Publications",
+        "Blog",
+        "Contact"
+      ],
+      "interests": [
+        {
+          "title": "GNSS Reflectometry",
+          "description": "Ocean surface wind retrieval using reflected GNSS signals."
+        },
+        {
+          "title": "Tropical Cyclones",
+          "description": "Satellite observations of extreme winds and storm-scale conditions."
+        },
+        {
+          "title": "Ocean Remote Sensing",
+          "description": "Multi-sensor observations of ocean winds, waves and sea state."
+        }
+      ],
+      "worker": "",
+      "sitekey": ""
+    }
+  }
 };
