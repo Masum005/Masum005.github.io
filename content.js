@@ -86,6 +86,19 @@ window.PORTFOLIO_CONTENT = {
       "documents": [],
       "related": [],
       "children": []
+    },
+    {
+      "id": "v62-web-portfolio",
+      "title": "Web Development",
+      "kind": "Independent project",
+      "meta": "Personal portfolio website",
+      "description": "Development and management of a responsive personal portfolio with online content editing, document uploads and a personal blog.",
+      "link": "https://masum005.github.io/",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
     }
   ],
   "publications": [
@@ -324,6 +337,175 @@ window.PORTFOLIO_CONTENT = {
       "documents": [],
       "related": [],
       "children": []
+    },
+    {
+      "id": "v62-skill-matlab",
+      "title": "MATLAB",
+      "kind": "Programming & scientific computing",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-r",
+      "title": "R",
+      "kind": "Programming & scientific computing",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-deep-learning",
+      "title": "Deep learning",
+      "kind": "AI & computer vision",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-computer-vision",
+      "title": "Computer vision",
+      "kind": "AI & computer vision",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-sql",
+      "title": "SQL",
+      "kind": "Data analysis & visualization",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-power-bi",
+      "title": "Power BI",
+      "kind": "Data analysis & visualization",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-tableau",
+      "title": "Tableau",
+      "kind": "Data analysis & visualization",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-microsoft-office",
+      "title": "Microsoft Office",
+      "kind": "Data analysis & visualization",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-hfss",
+      "title": "HFSS",
+      "kind": "Engineering software",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-communication",
+      "title": "Communication",
+      "kind": "Professional skills",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-problem-solving",
+      "title": "Problem-solving",
+      "kind": "Professional skills",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-leadership",
+      "title": "Leadership",
+      "kind": "Professional skills",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
+    },
+    {
+      "id": "v62-skill-team-motivation",
+      "title": "Team motivation",
+      "kind": "Professional skills",
+      "meta": "",
+      "description": "",
+      "link": "",
+      "images": [],
+      "documents": [],
+      "related": [],
+      "children": [],
+      "hidden": false
     }
   ],
   "ventures": [],
@@ -417,7 +599,7 @@ window.PORTFOLIO_CONTENT = {
       ],
       "interests": [
         {
-          "title": "GNSS Reflectometry",
+          "title": "GNSS Reflectometry (Gnss-R)",
           "description": "Ocean surface wind retrieval using reflected GNSS signals."
         },
         {
@@ -430,7 +612,8 @@ window.PORTFOLIO_CONTENT = {
         }
       ],
       "worker": "",
-      "sitekey": ""
+      "sitekey": "",
+      "backgroundV62": true
     }
   }
 };
