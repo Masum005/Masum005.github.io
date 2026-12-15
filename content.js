@@ -16,7 +16,7 @@ window.PORTFOLIO_CONTENT = {
     "background": "#f8f7f3",
     "ink": "#18334a",
     "facebook": "https://www.facebook.com/Injamam.H.Masum",
-    "orcid": "",
+    "orcid": "https://orcid.org/0009-0009-0640-1431",
     "socialLinks": []
   },
   "education": [
